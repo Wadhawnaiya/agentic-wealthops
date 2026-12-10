@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Agentic WealthOps - AI Agents for Indian Financial Operations">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="55%" stop-color="#1C2541"/>
+      <stop offset="100%" stop-color="#0F3D3E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+
+  <!-- Subtle Grid Dots -->
+  <g fill="#FFFFFF" opacity="0.06">
+    <circle cx="960" cy="56" r="3"/><circle cx="995" cy="56" r="3"/><circle cx="1030" cy="56" r="3"/><circle cx="1065" cy="56" r="3"/><circle cx="1100" cy="56" r="3"/><circle cx="1135" cy="56" r="3"/>
+    <circle cx="960" cy="91" r="3"/><circle cx="995" cy="91" r="3"/><circle cx="1030" cy="91" r="3"/><circle cx="1065" cy="91" r="3"/><circle cx="1100" cy="91" r="3"/><circle cx="1135" cy="91" r="3"/>
+    <circle cx="960" cy="126" r="3"/><circle cx="995" cy="126" r="3"/><circle cx="1030" cy="126" r="3"/><circle cx="1065" cy="126" r="3"/><circle cx="1100" cy="126" r="3"/><circle cx="1135" cy="126" r="3"/>
+    <circle cx="960" cy="161" r="3"/><circle cx="995" cy="161" r="3"/><circle cx="1030" cy="161" r="3"/><circle cx="1065" cy="161" r="3"/><circle cx="1100" cy="161" r="3"/><circle cx="1135" cy="161" r="3"/>
+  </g>
+
+  <!-- Decorative Flow Rings on Right -->
+  <circle cx="1035" cy="170" r="95" fill="none" stroke="#10B981" stroke-width="1.5" opacity="0.25"/>
+  <circle cx="1035" cy="170" r="65" fill="none" stroke="#38BDF8" stroke-width="1.5" opacity="0.3"/>
+  <circle cx="1035" cy="170" r="36" fill="#10B981" opacity="0.14"/>
+  <text x="1035" y="182" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="700" fill="#34D399">₹</text>
+
+  <!-- Pill Badge -->
+  <rect x="64" y="48" width="318" height="30" rx="15" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-opacity="0.45"/>
+  <text x="82" y="68" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" letter-spacing="0.6" fill="#6EE7B7">OPEN-SOURCE PLAYBOOK &amp; AI AGENT SKILL</text>
+
+  <!-- Title -->
+  <text x="64" y="138" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="52" font-weight="800" fill="#FFFFFF">Agentic WealthOps</text>
+
+  <!-- Accent Bar -->
+  <rect x="64" y="154" width="120" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Plain-English Subtitle -->
+  <text x="64" y="196" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="400" fill="#CBD5E1">Automate the boring 80–90% of Indian stockbroking, mutual fund,</text>
+  <text x="64" y="224" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="400" fill="#CBD5E1">and insurance back-office work — safely, with humans in control.</text>
+
+  <!-- Stat Pills -->
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600">
+    <rect x="64" y="252" width="142" height="32" rx="8" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <text x="135" y="273" text-anchor="middle" fill="#F8FAFC">52 Use Cases</text>
+
+    <rect x="220" y="252" width="154" height="32" rx="8" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <text x="297" y="273" text-anchor="middle" fill="#F8FAFC">5 Deep Playbooks</text>
+
+    <rect x="388" y="252" width="180" height="32" rx="8" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <text x="478" y="273" text-anchor="middle" fill="#FDE68A">SEBI • IRDAI • DPDPA</text>
+
+    <rect x="582" y="252" width="176" height="32" rx="8" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <text x="670" y="273" text-anchor="middle" fill="#7DD3FC">Ready-to-Use Skill</text>
+  </g>
+</svg>

@@ -1,31 +1,28 @@
-# Chapter 11: Client and Transaction Management
+# Chapter 11: MF Client Onboarding & Transaction Management
 
-> Onboarding, SIP processing, switches, and redemptions
+> Zero-touch eKYC, SIP bounce recovery, BSE StAR MF / MFU automation, and client servicing
 
-*[Detailed content to be expanded. Key sections:]*
+## 1. Digital Onboarding (eKYC + Mandate Setup)
+- **KRA Check First:** Query CVL/NDML/CAMS KRA by PAN. If `KYC Validated`, skip redundant uploads and go straight to **BSE StAR MF / MFU** UCC creation.
+- **If `KYC Registered` or `On-Hold`:** Guide the investor via WhatsApp through Aadhaar OTP / DigiLocker re-KYC in plain language.
+- **Mandate Health:** Prefer **UPI AutoPay** for SIPs up to the NPCI recurring limit (instant approval) and **e-NACH** for higher amounts.
 
-## Digital Onboarding
-- eKYC via Aadhaar OTP / CKYC
-- Risk profiling and suitability assessment
-- BSE StAR MF / MFU registration
-- UPI AutoPay mandate setup
+## 2. SIP Lifecycle & Failed SIP Recovery (Top Quick Win)
+A single missed SIP doesn't just lose one instalment—it can break a 10-year client habit and lose years of trail AUM.
 
-## SIP Management
-- SIP registration automation
-- SIP bounce detection and recovery
-- SIP step-up/pause/cancel processing
-- Mandate health monitoring
+| Trigger | Agent Action | Guardrail |
+|---|---|---|
+| **3 days before SIP date** | Predict low-balance risk on frequent bouncers; send gentle reminder | Never share raw bank numbers in WhatsApp |
+| **SIP bounce detected** (from CAMS/KFintech feed) | Classify reason (`INSUFFICIENT_FUNDS`, `MANDATE_EXPIRED`, `BANK_HOLIDAY`) | Wait for official RTA/exchange feed confirmation |
+| **Client outreach** | Send personalized WhatsApp with 1-tap UPI lumpsum catch-up link or mandate re-auth | Log all consent & opt-outs |
+| **3 consecutive bounces** | Flag RM before exchange auto-cancels the SIP | Human calls high-AUM clients |
 
-## Transaction Processing
-- Lumpsum purchase order management
-- Redemption processing
-- Switch execution
-- STP/SWP setup and management
+## 3. Lumpsum, Switch, STP & SWP Execution
+- **Client request parsing:** Client emails or WhatsApps *"Switch 2L from HDFC Liquid to Flexi Cap"*.
+- **Validation:** Deterministic check verifies folio balance, exit load impact, short-term capital gains warning, and EUIN tagging—then queues an order confirmation link (2FA/OTP) for the client to approve before hitting **BSE StAR MF / MFU**.
 
-## Client Servicing
-- Portfolio statement generation
-- Tax report preparation
-- Query resolution automation
+## 4. Client Servicing & Tax Reports
+Auto-generate plain-English portfolio summaries, ELSS lock-in trackers, and capital-gains packs (LTCG/STCG split) during tax season without ops manually exporting 500 PDFs.
 
 ---
 

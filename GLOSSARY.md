@@ -99,6 +99,10 @@
 | **RPA** | Robotic Process Automation — the previous generation of automation. Software bots that click buttons and type into screens, mimicking human actions. Works for simple, unchanging workflows. Breaks when UIs change. |
 | **Tool use / Function calling** | The ability of an LLM to call external tools — APIs, databases, browsers, file systems — as part of its workflow. This is what makes "agentic" AI possible. |
 | **Vector search / RAG** | Retrieval-Augmented Generation — a technique where the AI first searches a knowledge base for relevant information, then generates a response using that context. Useful for policy lookups, regulatory queries. |
+| **DPDPA 2023** | India's Digital Personal Data Protection Act — requires clear user consent, collecting only necessary data, protecting sensitive PII (like PAN/Aadhaar/bank details), and honoring data rights. |
+| **IMPS Penny-Drop** | Depositing ₹1 into a client's bank account via instant banking rails to verify the account is active and confirm the exact account holder name registered with the bank. |
+| **Maker-Checker** | A classic banking safety rule where one person/agent prepares an action ("Maker") and a second authorized human verifies and approves it ("Checker") before it takes effect. |
+| **Shadow Mode** | A safe testing phase where the AI agent runs alongside humans for 1–2 weeks and logs what it *would* do, without changing any real data or contacting clients. |
 
 ---
 

@@ -1,130 +1,36 @@
 # Contributing to Agentic WealthOps
 
-> This repo gets better every time someone who actually does this work reads it and says "you missed something."
+> This project gets better every time someone who actually does this work reads it and says *"you missed an edge case here."*
 
 ---
 
-## Why Contribute
+## Why Contribute?
 
-This is the only open-source resource that maps Indian financial services operations at the granular level needed to actually automate them. Every contribution makes it more accurate, more comprehensive, and more useful for the thousands of people who will use it to transform their organizations.
-
-**Your name goes on a resource that could reshape how 2-3 lakh ops professionals work.**
+This is an open-source playbook and AI agent skill mapping Indian financial services operations at the level of detail needed to actually automate them safely. Every correction, prompt, or playbook helps ops teams, distributors, and engineers across India replace late-night manual copy-paste work with reliable workflows.
 
 ---
 
-## What We Need Most
+## What Helps Most
 
-### 1. Ops Practitioners Who Can Say "That is Not How It Works"
-If you work in settlement, KYC, compliance, commission processing, or any back-office function at a broker, AMC, distributor, or insurer -- we want your corrections. Every process we describe should match reality. If it does not, tell us.
-
-### 2. Engineers Who Have Built This Stuff
-If you have built an agent for any of the 52 use cases (even partially, even as a POC), we want your implementation learnings. What worked? What did not? What did the LLM get wrong?
-
-### 3. Regulatory Experts
-SEBI circulars change quarterly. IRDAI guidelines are evolving rapidly. AMFI norms get updated. If you spot something outdated or incorrect in our regulatory sections, please fix it.
-
-### 4. Founders and Product Leaders
-If you are building a product that automates any of these operations -- or if you have tried and learned why it is hard -- share your perspective. War stories are better than theory.
-
-### 5. Data Scientists and ML Engineers
-If you have benchmark data on LLM accuracy for financial document extraction, reconciliation, or classification -- we want it. Numbers beat claims.
+1. **Ops Practitioners ("That is not how it works at 6 PM"):** Tell us where settlement, KRA, CAMS/KFintech reverse feeds, or TPA workflows differ in real life.
+2. **Developers & AI Engineers:** Share anonymized benchmarks, prompt patterns, JSON schemas, or Python starters for any of the 52 use cases.
+3. **Compliance & Regulatory Experts:** Flag outdated SEBI, IRDAI, AMFI, or DPDPA references.
+4. **Plain-English Editors:** Spot jargon that needs a simpler explanation in [GLOSSARY.md](GLOSSARY.md) or [README.md](README.md).
 
 ---
 
-## How to Contribute
+## How to Submit a Contribution
 
-1. **Star the repo** (seriously, it helps with discoverability)
-2. **Fork** the repository
-3. **Create a branch** (git checkout -b feature/your-contribution)
-4. **Make your changes** following the guidelines below
-5. **Submit a Pull Request** with a clear description
-
-For quick corrections: Just open an Issue. We will fix it.
-
-For substantial additions: Please discuss in Issues first so we can align on scope and approach.
-
----
-
-## Writing Guidelines
-
-**Be specific to Indian BFSI.** Every example should use Indian system names (CAMS not Pershing, CDSL not DTCC, SEBI not SEC, BSE StAR MF not Schwab).
-
-**Be practical, not theoretical.** If you describe a process, include: who does it, what system they use, what data they handle, how long it takes, what goes wrong.
-
-**Write for three audiences simultaneously:**
-- Ops person with 20 years experience should nod and think "yes, that is exactly how it works"
-- PM with no BFSI background should understand what the process is and why it matters
-- Developer who needs to build it should have enough detail to start coding
+1. **Star the repo** so more ops teams and builders discover it.
+2. **Fork** the repository and create a branch (`git checkout -b feature/your-improvement`).
+3. **Keep it grounded in Indian BFSI:** Use real Indian systems (`CAMS`, `CDSL`, `SEBI`, `BSE StAR MF`, `IRDAI`)—never generic US examples.
+4. **Write for three readers at once:**
+   - An **ops veteran** nods *"yes, that's real"*
+   - A **normal person / PM** understands *why it matters* in plain English
+   - A **developer** has enough specifics to start building safely
+5. **Include guardrails:** Every new playbook or example must specify human-in-the-loop gates and failure fallbacks.
+6. **Open a Pull Request** (or open an Issue for quick suggestions).
 
 ---
 
-## Recognition
-
-All contributors will be acknowledged in the README. Significant contributions will be credited in the relevant chapter.
-
-**Thank you for making this resource better. The next person who reads this might be your colleague, your competitor, or your future hire. Let us make sure they find something excellent.**
-# Contributing to Agentic WealthOps
-
-> This repo gets better every time someone who actually does this work reads it and says "you missed something."
-
----
-
-## Why Contribute
-
-This is the only open-source resource that maps Indian financial services operations at the granular level needed to actually automate them.
-
-**Your name goes on a resource that could reshape how 2-3 lakh ops professionals work.**
-
----
-
-## What We Need Most
-
-### 1. Ops Practitioners Who Can Say "That is Not How It Works"
-If you work in settlement, KYC, compliance, commission processing, or any back-office function at a broker, AMC, distributor, or insurer -- we want your corrections.
-
-### 2. Engineers Who Have Built This Stuff
-If you have built an agent for any of the 52 use cases (even partially, even as a POC), we want your implementation learnings.
-
-### 3. Regulatory Experts
-SEBI circulars change quarterly. IRDAI guidelines are evolving rapidly. AMFI norms get updated. If you spot something outdated or incorrect in our regulatory sections, please fix it.
-
-### 4. Founders and Product Leaders
-If you are building a product that automates any of these operations -- or if you have tried and learned why it is hard -- share your perspective. War stories are better than theory.
-
-### 5. Data Scientists and ML Engineers
-If you have benchmark data on LLM accuracy for financial document extraction, reconciliation, or classification -- we want it. Numbers beat claims.
-
----
-
-## How to Contribute
-
-1. **Star the repo** (seriously, it helps with discoverability)
-2. **Fork** the repository
-3. **Create a branch** (git checkout -b feature/your-contribution)
-4. **Make your changes** following the guidelines below
-5. **Submit a Pull Request** with a clear description
-
-For quick corrections: Just open an Issue. We will fix it.
-
-For substantial additions: Please discuss in Issues first so we can align on scope and approach.
-
----
-
-## Writing Guidelines
-
-**Be specific to Indian BFSI.** Every example should use Indian system names (CAMS not Pershing, CDSL not DTCC, SEBI not SEC, BSE StAR MF not Schwab).
-
-**Be practical, not theoretical.** If you describe a process, include: who does it, what system they use, what data they handle, how long it takes, what goes wrong.
-
-**Write for three audiences simultaneously:**
-- Ops person with 20 years experience should nod and think "yes, that is exactly how it works"
-- PM with no BFSI background should understand what the process is and why it matters
-- Developer who needs to build it should have enough detail to start coding
-
----
-
-## Recognition
-
-All contributors will be acknowledged in the README. Significant contributions will be credited in the relevant chapter.
-
-**Thank you for making this resource better.**
+**Back to:** [README](README.md)

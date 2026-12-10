@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WealthOpsEmailTriage",
+  "description": "Structured classification and routing output for Indian BFSI operational emails.",
+  "type": "object",
+  "required": [
+    "category",
+    "urgency",
+    "confidence",
+    "requires_human_approval",
+    "summary",
+    "extracted_entities",
+    "recommended_route"
+  ],
+  "properties": {
+    "category": {
+      "type": "string",
+      "enum": [
+        "EXCHANGE_CIRCULAR",
+        "CORPORATE_ACTION",
+        "AMC_SCHEME_UPDATE",
+        "COMMISSION_STATEMENT",
+        "CLIENT_SERVICE_REQUEST",
+        "CLIENT_SENSITIVE_MODIFICATION",
+        "CLIENT_COMPLAINT_SCORES",
+        "INSURER_CLAIM_UPDATE",
+        "REGULATORY_QUERY",
+        "SPAM_OR_IRRELEVANT"
+      ]
+    },
+    "urgency": {
+      "type": "string",
+      "enum": ["CRITICAL_SAME_DAY", "HIGH_24H", "NORMAL_48H", "LOW"]
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "requires_human_approval": {
+      "type": "boolean",
+      "description": "Must be true for CLIENT_SENSITIVE_MODIFICATION, CLIENT_COMPLAINT_SCORES, REGULATORY_QUERY, or confidence < 0.90."
+    },
+    "summary": {
+      "type": "string",
+      "maxLength": 300
+    },
+    "extracted_entities": {
+      "type": "object",
+      "properties": {
+        "source_institution": { "type": ["string", "null"] },
+        "circular_or_ref_no": { "type": ["string", "null"] },
+        "effective_date": { "type": ["string", "null"], "format": "date" },
+        "action_deadline": { "type": ["string", "null"], "format": "date" },
+        "isin": { "type": ["string", "null"] },
+        "client_ucc_or_folio": { "type": ["string", "null"] },
+        "amount_inr": { "type": ["number", "null"] }
+      }
+    },
+    "recommended_route": {
+      "type": "string",
+      "enum": [
+        "COMPLIANCE_CALENDAR_QUEUE",
+        "CORPORATE_ACTIONS_DESK",
+        "MF_SCHEME_MASTER_QUEUE",
+        "COMMISSION_RECON_ENGINE",
+        "CRM_SERVICE_DESK",
+        "AUTHENTICATED_PORTAL_REDIRECT",
+        "ESCALATION_COMPLIANCE_HEAD",
+        "ARCHIVE"
+      ]
+    }
+  }
+}
